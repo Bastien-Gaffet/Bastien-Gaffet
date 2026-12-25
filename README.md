@@ -60,7 +60,7 @@ Une bonne partie de mon travail vit dans des dépôts privés : des applications
 
 <!-- ACTIVITY:START -->
 - <a href="https://github.com/Bastien-Gaffet/reveilleur"><b>reveilleur</b></a> &middot; il y a 3 jours &middot; <a href="https://github.com/Bastien-Gaffet/reveilleur/commit/669768b16cb624767c75f7a87048f35faef1d1b4"><code>Garder un serveur prêt après le changement de journal quotidien</code></a>
-- <a href="https://github.com/Bastien-Gaffet/portfolio-bastien-gaffet"><b>portfolio-bastien-gaffet</b></a> &middot; il y a 23 jours &middot; <a href="https://github.com/Bastien-Gaffet/portfolio-bastien-gaffet/commit/930dcd05901cd8de793c03ebcd7745cbe73c6a99"><code>Synata card: symbol before the word, the retained wordmark</code></a>
+- <a href="https://github.com/Bastien-Gaffet/portfolio-bastien-gaffet"><b>portfolio-bastien-gaffet</b></a> &middot; il y a 24 jours &middot; <a href="https://github.com/Bastien-Gaffet/portfolio-bastien-gaffet/commit/930dcd05901cd8de793c03ebcd7745cbe73c6a99"><code>Synata card: symbol before the word, the retained wordmark</code></a>
 - <a href="https://github.com/Bastien-Gaffet/enphase-clarity"><b>enphase-clarity</b></a> &middot; il y a 1 mois &middot; <a href="https://github.com/Bastien-Gaffet/enphase-clarity/commit/1c0e2ab702931643e7eb51cba29c4f5cfc701b1a"><code>docs: polices embarquées et test sur émulateur dans le README</code></a>
 - <a href="https://github.com/Bastien-Gaffet/glacify"><b>glacify</b></a> &middot; il y a 1 mois &middot; <a href="https://github.com/Bastien-Gaffet/glacify/commit/7df032d3676cda3bddb4f66c312f163cc0648f50"><code>Service tab recap in the pop look</code></a>
 - <a href="https://github.com/Bastien-Gaffet/champs-proteges"><b>champs-proteges</b></a> &middot; il y a 2 mois &middot; <a href="https://github.com/Bastien-Gaffet/champs-proteges/commit/88e5cc0c30225e38d06fe04d6b114fa801101417"><code>Version publique (noms et adresses d&#x27;exemple)</code></a>
@@ -78,5 +78,5 @@ Une bonne partie de mon travail vit dans des dépôts privés : des applications
 </picture>
 
 <!-- STATS:START -->
-<sub>18 dépôts publics &middot; 33 privés &middot; 5 étoiles &middot; mis à jour automatiquement le 24 déc. 2026</sub>
+<sub>18 dépôts publics &middot; 33 privés &middot; 5 étoiles &middot; mis à jour automatiquement le 25 déc. 2026</sub>
 <!-- STATS:END -->
