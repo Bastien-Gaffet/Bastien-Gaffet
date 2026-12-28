@@ -59,7 +59,7 @@ Une bonne partie de mon travail vit dans des dépôts privés : des applications
 ### Activité récente
 
 <!-- ACTIVITY:START -->
-- <a href="https://github.com/Bastien-Gaffet/reveilleur"><b>reveilleur</b></a> &middot; aujourd'hui &middot; <a href="https://github.com/Bastien-Gaffet/reveilleur/commit/04677f822e646968666c83a05593de7839ebaf93"><code>Ne plus arrêter aussitôt un serveur démarré à la main</code></a>
+- <a href="https://github.com/Bastien-Gaffet/reveilleur"><b>reveilleur</b></a> &middot; hier &middot; <a href="https://github.com/Bastien-Gaffet/reveilleur/commit/04677f822e646968666c83a05593de7839ebaf93"><code>Ne plus arrêter aussitôt un serveur démarré à la main</code></a>
 - <a href="https://github.com/Bastien-Gaffet/portfolio-bastien-gaffet"><b>portfolio-bastien-gaffet</b></a> &middot; il y a 27 jours &middot; <a href="https://github.com/Bastien-Gaffet/portfolio-bastien-gaffet/commit/930dcd05901cd8de793c03ebcd7745cbe73c6a99"><code>Synata card: symbol before the word, the retained wordmark</code></a>
 - <a href="https://github.com/Bastien-Gaffet/glacify"><b>glacify</b></a> &middot; il y a 1 mois &middot; <a href="https://github.com/Bastien-Gaffet/glacify/commit/7df032d3676cda3bddb4f66c312f163cc0648f50"><code>Service tab recap in the pop look</code></a>
 - <a href="https://github.com/Bastien-Gaffet/champs-proteges"><b>champs-proteges</b></a> &middot; il y a 2 mois &middot; <a href="https://github.com/Bastien-Gaffet/champs-proteges/commit/88e5cc0c30225e38d06fe04d6b114fa801101417"><code>Version publique (noms et adresses d&#x27;exemple)</code></a>
@@ -78,5 +78,5 @@ Une bonne partie de mon travail vit dans des dépôts privés : des applications
 </picture>
 
 <!-- STATS:START -->
-<sub>17 dépôts publics &middot; 35 privés &middot; 5 étoiles &middot; mis à jour automatiquement le 28 déc. 2026</sub>
+<sub>17 dépôts publics &middot; 36 privés &middot; 5 étoiles &middot; mis à jour automatiquement le 28 déc. 2026</sub>
 <!-- STATS:END -->
