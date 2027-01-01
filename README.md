@@ -78,5 +78,5 @@ Une bonne partie de mon travail vit dans des dépôts privés : des applications
 </picture>
 
 <!-- STATS:START -->
-<sub>17 dépôts publics &middot; 36 privés &middot; 6 étoiles &middot; mis à jour automatiquement le 31 déc. 2026</sub>
+<sub>17 dépôts publics &middot; 36 privés &middot; 6 étoiles &middot; mis à jour automatiquement le 1 janv. 2027</sub>
 <!-- STATS:END -->
